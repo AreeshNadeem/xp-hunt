@@ -1,0 +1,75 @@
+/* English/numeral pixel display face — used sparingly, for headings, buttons,
+   stat numbers, and the retro-TV screen. Never for body paragraphs: it's
+   illegible past a few words at small sizes. */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@600;700;800;900&display=swap');
+
+/* Urdu face — see UrduBadge.tsx and the README "Typography & the Pakistani
+   touch" section for why this is a real shaped font and not a pixel font. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: theme('colors.sky.DEFAULT');
+}
+
+body {
+  font-family: theme('fontFamily.body');
+  color: theme('colors.ink.DEFAULT');
+}
+
+/* Keeps every hand-built pixel icon crisp at any scale instead of letting
+   the browser smooth/blur the squares. */
+img.pixel-art,
+svg.pixel-art {
+  image-rendering: pixelated;
+}
+
+/* Thick "8-bit" outline + drop shadow used on buttons and cards throughout. */
+.pixel-border {
+  border: 3px solid theme('colors.ink.DEFAULT');
+  box-shadow: theme('boxShadow.pixel');
+}
+
+/* CRT scanline overlay, used behind the retro-TV component and the Urdu
+   badges so both feel like they belong to the same "screen" language. */
+.crt-screen {
+  position: relative;
+  overflow: hidden;
+}
+.crt-screen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.08) 0px,
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+}
+
+.blink-cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 1em;
+  background: currentColor;
+  vertical-align: middle;
+  animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blink-cursor {
+    animation: none;
+    opacity: 1;
+  }
+}

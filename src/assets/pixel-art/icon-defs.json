@@ -1,0 +1,184 @@
+{
+  "icons": {
+    "chai-cup": {
+      "label": "Chai cup",
+      "category": "Food quests",
+      "cell": 10,
+      "palette": { ".": null, "i": "#454672", "h": "#A9714A", "c": "#FBF4E4", "t": "#EFE2C4" },
+      "rows": [
+        "..t...t.",
+        "...t.t..",
+        "........",
+        ".hhhhh..",
+        "ihhhhhci",
+        "icccccii",
+        "icccccii",
+        ".iiiiii."
+      ]
+    },
+    "kite": {
+      "label": "Patang (kite)",
+      "category": "Adventure quests",
+      "cell": 10,
+      "palette": { ".": null, "i": "#454672", "g": "#EFC15B", "b": "#F3C4D9" },
+      "rows": [
+        "...ii...",
+        "..iggi..",
+        ".iggggi.",
+        "iggggggi",
+        ".iggggi.",
+        "..iggi..",
+        "...ii...",
+        "....b..."
+      ]
+    },
+    "camera": {
+      "label": "Camera",
+      "category": "Photography quests",
+      "cell": 10,
+      "palette": { ".": null, "i": "#454672", "c": "#FBF4E4", "V": "#8E81C4", "g": "#EFC15B" },
+      "rows": [
+        "..icci..",
+        "iiiiiiii",
+        "icccccci",
+        "iciVVici",
+        "icVVVVci",
+        "iciVVici",
+        "icccgcci",
+        "iiiiiiii"
+      ]
+    },
+    "mango": {
+      "label": "Mango",
+      "category": "Decorative / culture",
+      "cell": 10,
+      "palette": { ".": null, "i": "#454672", "g": "#EFC15B", "l": "#9FCB94", "L": "#5E9A5C", "r": "#C26B4A" },
+      "rows": [
+        "...L....",
+        "..ll....",
+        ".rgggi..",
+        "rgggggi.",
+        "rgggggi.",
+        ".rggggi.",
+        "..rgggi.",
+        "...iii.."
+      ]
+    },
+    "crescent-moon": {
+      "label": "Crescent moon — a generic night/streak motif",
+      "category": "Decorative / achievements",
+      "cell": 10,
+      "palette": { ".": null, "g": "#EFC15B" },
+      "rows": [
+        "..gggg..",
+        ".gg..gg.",
+        "gg....g.",
+        "gg......",
+        "gg......",
+        "gg....g.",
+        ".gg..gg.",
+        "..gggg.."
+      ]
+    },
+    "trophy": {
+      "label": "Trophy",
+      "category": "Leaderboard",
+      "cell": 10,
+      "palette": { ".": null, "g": "#EFC15B", "G": "#CE9A2E", "c": "#FBF4E4", "i": "#454672" },
+      "rows": [
+        "..gggg..",
+        ".gggggg.",
+        "GggggggG",
+        ".gggggg.",
+        "...gg...",
+        "...gg...",
+        "..cccc..",
+        ".iiiiii."
+      ]
+    },
+    "mountain": {
+      "label": "Mountains",
+      "category": "Adventure quests",
+      "cell": 10,
+      "palette": { ".": null, "i": "#454672", "v": "#C9C1E8", "L": "#5E9A5C", "l": "#9FCB94", "w": "#FBF4E4" },
+      "rows": [
+        "...w....",
+        "..www...",
+        ".vvvvv..",
+        "vvvvvLL.",
+        "ivvvLLLi",
+        "ivvLLLLi",
+        "illlllli",
+        "iiiiiiii"
+      ]
+    },
+    "rosette": {
+      "label": "Truck-art rosette",
+      "category": "Skill / community quests, dividers",
+      "cell": 10,
+      "palette": { ".": null, "b": "#F3C4D9", "B": "#D88FB3", "g": "#EFC15B" },
+      "rows": [
+        "..b..b..",
+        ".bBbbBb.",
+        "..bggb..",
+        "bBggggBb",
+        "bBggggBb",
+        "..bggb..",
+        ".bBbbBb.",
+        "..b..b.."
+      ]
+    },
+    "minar-e-pakistan": {
+      "label": "Minar-e-Pakistan silhouette",
+      "category": "Culture quests",
+      "cell": 10,
+      "palette": { ".": null, "i": "#454672", "g": "#EFC15B", "c": "#FBF4E4", "v": "#C9C1E8" },
+      "rows": [
+        "...g....",
+        "...i....",
+        "..ggg...",
+        ".ccccc..",
+        ".ccccc..",
+        "..ccc...",
+        "..ccc...",
+        "..ccc...",
+        "..ccc...",
+        ".ccccc..",
+        "vccccccv",
+        "vvvvvvvv",
+        "vvvvvvvv",
+        "iiiiiiii"
+      ]
+    },
+    "truck-art-strip": {
+      "label": "Truck-art bunting border (tileable)",
+      "category": "Section dividers — repeat-x as a CSS background",
+      "cell": 10,
+      "tileable": "horizontal",
+      "palette": { ".": null, "g": "#EFC15B", "b": "#F3C4D9" },
+      "rows": [
+        "ggggbbbb",
+        ".gg..bb.",
+        "..g....b",
+        "........"
+      ]
+    },
+    "sindhi-block-tile": {
+      "label": "Sindhi ajrak-inspired block-print motif (tileable)",
+      "category": "Optional textile accent — use sparingly, e.g. one card border",
+      "cell": 10,
+      "tileable": "both",
+      "palette": { ".": null, "n": "#33365C", "r": "#8B3A3A" },
+      "rows": [
+        "n......n",
+        ".r....r.",
+        "..n..n..",
+        "...rr...",
+        "...rr...",
+        "..n..n..",
+        ".r....r.",
+        "n......n"
+      ]
+    }
+  }
+}
